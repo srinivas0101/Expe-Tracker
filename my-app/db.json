@@ -1,0 +1,380 @@
+{
+  "user": {
+    "id": "usr_1",
+    "name": "Srinivas Gupta",
+    "email": "srinivas@example.com",
+    "initials": "SG",
+    "currency": "INR",
+    "plan": "Personal Pro",
+    "defaultAccountId": "acc_hdfc"
+  },
+  "accounts": [
+    {
+      "id": "acc_hdfc",
+      "name": "HDFC Salary",
+      "type": "bank",
+      "institution": "HDFC Bank",
+      "last4": "4821",
+      "balance": 245000,
+      "theme": "blue",
+      "includeInTotal": true
+    },
+    {
+      "id": "acc_sbi",
+      "name": "SBI Savings",
+      "type": "bank",
+      "institution": "State Bank of India",
+      "last4": "9104",
+      "balance": 125000,
+      "theme": "indigo",
+      "includeInTotal": true
+    },
+    {
+      "id": "acc_cash",
+      "name": "Cash Wallet",
+      "type": "cash",
+      "institution": "Pocket Cash",
+      "last4": "CASH",
+      "balance": 14500,
+      "theme": "emerald",
+      "includeInTotal": true
+    },
+    {
+      "id": "acc_home_cash",
+      "name": "Home Safe Cash",
+      "type": "cash",
+      "institution": "Emergency Cash",
+      "last4": "SAFE",
+      "balance": 20000,
+      "theme": "teal",
+      "includeInTotal": true
+    },
+    {
+      "id": "acc_upi",
+      "name": "PhonePe / UPI Lite",
+      "type": "wallet",
+      "institution": "Digital Wallet",
+      "last4": "UPI",
+      "balance": 4250,
+      "theme": "violet",
+      "includeInTotal": true
+    },
+    {
+      "id": "acc_cc",
+      "name": "HDFC Millennia",
+      "type": "card",
+      "institution": "Credit Card",
+      "last4": "7732",
+      "balance": -8450,
+      "creditLimit": 150000,
+      "theme": "slate",
+      "includeInTotal": true
+    }
+  ],
+  "categories": [
+    { "id": "cat_food", "name": "Food & Dining", "type": "expense", "icon": "utensils", "color": "#f97316" },
+    { "id": "cat_groceries", "name": "Groceries", "type": "expense", "icon": "shopping-bag", "color": "#10b981" },
+    { "id": "cat_transport", "name": "Transport & Fuel", "type": "expense", "icon": "car", "color": "#0ea5e9" },
+    { "id": "cat_shopping", "name": "Shopping", "type": "expense", "icon": "shirt", "color": "#8b5cf6" },
+    { "id": "cat_bills", "name": "Bills & Utilities", "type": "expense", "icon": "zap", "color": "#eab308" },
+    { "id": "cat_health", "name": "Health & Medical", "type": "expense", "icon": "heart-pulse", "color": "#ef4444" },
+    { "id": "cat_entertainment", "name": "Entertainment", "type": "expense", "icon": "film", "color": "#ec4899" },
+    { "id": "cat_rent", "name": "Rent & Housing", "type": "expense", "icon": "home", "color": "#6366f1" },
+    { "id": "cat_investment", "name": "Investments", "type": "expense", "icon": "line-chart", "color": "#0284c7" },
+    { "id": "cat_friend", "name": "Friend Transfer", "type": "expense", "icon": "send", "color": "#d97706" },
+    { "id": "cat_other_exp", "name": "Other Expense", "type": "expense", "icon": "circle-dot", "color": "#64748b" },
+    { "id": "cat_salary", "name": "Salary", "type": "income", "icon": "briefcase", "color": "#10b981" },
+    { "id": "cat_freelance", "name": "Freelance", "type": "income", "icon": "laptop", "color": "#3b82f6" },
+    { "id": "cat_dividend", "name": "Returns & Interest", "type": "income", "icon": "trending-up", "color": "#14b8a6" },
+    { "id": "cat_refund", "name": "Cashback & Refund", "type": "income", "icon": "rotate-ccw", "color": "#8b5cf6" }
+  ],
+  "transactions": [
+    {
+      "id": "txn_1",
+      "title": "Nifty 50 Index SIP",
+      "amount": 5000,
+      "type": "expense",
+      "categoryId": "cat_investment",
+      "accountId": "acc_hdfc",
+      "date": "2026-12-05",
+      "time": "10:00",
+      "repeat": "monthly",
+      "note": "Monthly mutual fund SIP via Groww"
+    },
+    {
+      "id": "txn_1b",
+      "title": "Sent to Rahul Sharma",
+      "amount": 1500,
+      "type": "expense",
+      "categoryId": "cat_friend",
+      "accountId": "acc_upi",
+      "date": "2026-12-04",
+      "time": "16:30",
+      "note": "Weekend trip advance"
+    },
+    {
+      "id": "txn_1c",
+      "title": "Morning Coffee & Breakfast",
+      "amount": 320,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "acc_upi",
+      "date": "2026-12-05",
+      "time": "09:15",
+      "note": "Third Wave Coffee via UPI Lite"
+    },
+    {
+      "id": "txn_2",
+      "title": "Local Vegetable Market",
+      "amount": 480,
+      "type": "expense",
+      "categoryId": "cat_groceries",
+      "accountId": "acc_cash",
+      "date": "2026-12-05",
+      "time": "08:10",
+      "note": "Fresh veggies & fruits paid in cash"
+    },
+    {
+      "id": "txn_3",
+      "title": "Amazon AWS & Cloud",
+      "amount": 1250,
+      "type": "expense",
+      "categoryId": "cat_bills",
+      "accountId": "acc_cc",
+      "date": "2026-12-04",
+      "time": "19:40",
+      "note": "Monthly side-project hosting"
+    },
+    {
+      "id": "txn_4",
+      "title": "ATM Cash Withdrawal",
+      "amount": 5000,
+      "type": "transfer",
+      "categoryId": "cat_other_exp",
+      "accountId": "acc_hdfc",
+      "toAccountId": "acc_cash",
+      "date": "2026-12-04",
+      "time": "14:20",
+      "note": "Refilled pocket cash wallet"
+    },
+    {
+      "id": "txn_5",
+      "title": "Swiggy Dinner Order",
+      "amount": 640,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "acc_upi",
+      "date": "2026-12-03",
+      "time": "21:05",
+      "note": "Paneer tikka bowl & lassi"
+    },
+    {
+      "id": "txn_6",
+      "title": "House Rent — December",
+      "amount": 18500,
+      "type": "expense",
+      "categoryId": "cat_rent",
+      "accountId": "acc_hdfc",
+      "date": "2026-12-02",
+      "time": "10:00",
+      "repeat": "monthly",
+      "note": "NEFT transfer to landlord"
+    },
+    {
+      "id": "txn_7",
+      "title": "Monthly Salary Credit",
+      "amount": 85000,
+      "type": "income",
+      "categoryId": "cat_salary",
+      "accountId": "acc_hdfc",
+      "date": "2026-12-01",
+      "time": "09:30",
+      "repeat": "monthly",
+      "note": "December payroll"
+    },
+    {
+      "id": "txn_8",
+      "title": "UPI Wallet Top-Up",
+      "amount": 3000,
+      "type": "transfer",
+      "categoryId": "cat_other_exp",
+      "accountId": "acc_sbi",
+      "toAccountId": "acc_upi",
+      "date": "2026-12-01",
+      "time": "11:15",
+      "note": "Quick small-payments top up"
+    },
+    {
+      "id": "txn_9",
+      "title": "D-Mart Monthly Groceries",
+      "amount": 3420,
+      "type": "expense",
+      "categoryId": "cat_groceries",
+      "accountId": "acc_hdfc",
+      "date": "2026-11-28",
+      "time": "18:30",
+      "note": "Household staples and snacks"
+    },
+    {
+      "id": "txn_10",
+      "title": "UI Design Freelance Sprint",
+      "amount": 18000,
+      "type": "income",
+      "categoryId": "cat_freelance",
+      "accountId": "acc_sbi",
+      "date": "2026-11-27",
+      "time": "16:00",
+      "note": "Mobile app prototype milestone"
+    },
+    {
+      "id": "txn_11",
+      "title": "Airtel Fiber Internet Bill",
+      "amount": 999,
+      "type": "expense",
+      "categoryId": "cat_bills",
+      "accountId": "acc_hdfc",
+      "date": "2026-11-26",
+      "time": "12:10",
+      "note": "200 Mbps monthly plan"
+    },
+    {
+      "id": "txn_12",
+      "title": "Shell Petrol Refill",
+      "amount": 1850,
+      "type": "expense",
+      "categoryId": "cat_transport",
+      "accountId": "acc_cc",
+      "date": "2026-11-24",
+      "time": "17:45",
+      "note": "Full tank"
+    },
+    {
+      "id": "txn_13",
+      "title": "Myntra Winter Jacket",
+      "amount": 2890,
+      "type": "expense",
+      "categoryId": "cat_shopping",
+      "accountId": "acc_cc",
+      "date": "2026-11-21",
+      "time": "15:20",
+      "note": "End of season offer"
+    },
+    {
+      "id": "txn_14",
+      "title": "Apollo Pharmacy",
+      "amount": 740,
+      "type": "expense",
+      "categoryId": "cat_health",
+      "accountId": "acc_cash",
+      "date": "2026-11-19",
+      "time": "11:40",
+      "note": "Vitamins & first aid"
+    },
+    {
+      "id": "txn_15",
+      "title": "PVR IMAX Movie Tickets",
+      "amount": 1120,
+      "type": "expense",
+      "categoryId": "cat_entertainment",
+      "accountId": "acc_cc",
+      "date": "2026-11-16",
+      "time": "20:00",
+      "note": "Weekend movie + popcorn"
+    },
+    {
+      "id": "txn_16",
+      "title": "Monthly Salary Credit",
+      "amount": 85000,
+      "type": "income",
+      "categoryId": "cat_salary",
+      "accountId": "acc_hdfc",
+      "date": "2026-11-01",
+      "time": "09:30",
+      "note": "November payroll"
+    },
+    {
+      "id": "txn_17",
+      "title": "House Rent — November",
+      "amount": 18500,
+      "type": "expense",
+      "categoryId": "cat_rent",
+      "accountId": "acc_hdfc",
+      "date": "2026-11-02",
+      "time": "10:00",
+      "note": "NEFT transfer"
+    },
+    {
+      "id": "txn_18",
+      "title": "Zomato Lunch Team Treat",
+      "amount": 2450,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "acc_hdfc",
+      "date": "2026-11-12",
+      "time": "13:30",
+      "note": "Biryani & desserts"
+    }
+  ],
+  "budgets": [
+    { "id": "bdg_1", "categoryId": "cat_food", "limit": 8000 },
+    { "id": "bdg_2", "categoryId": "cat_groceries", "limit": 6000 },
+    { "id": "bdg_3", "categoryId": "cat_shopping", "limit": 10000 },
+    { "id": "bdg_4", "categoryId": "cat_transport", "limit": 4500 },
+    { "id": "bdg_5", "categoryId": "cat_bills", "limit": 5000 }
+  ],
+  "splits": [
+    {
+      "id": "spl_1",
+      "name": "Rahul Sharma",
+      "amount": 5000,
+      "status": "lent",
+      "date": "2026-12-02",
+      "note": "Goa flight booking share",
+      "settled": false
+    },
+    {
+      "id": "spl_2",
+      "name": "Amit Kumar",
+      "amount": 1200,
+      "status": "borrowed",
+      "date": "2026-11-29",
+      "note": "Dinner split at BrewPub",
+      "settled": false
+    },
+    {
+      "id": "spl_3",
+      "name": "Priya Nair",
+      "amount": 850,
+      "status": "lent",
+      "date": "2026-11-25",
+      "note": "Cab & concert snacks",
+      "settled": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_1",
+      "title": "HDFC Millennia Statement Ready",
+      "message": "Current unbilled spend is ₹8,450 out of ₹1,50,000 limit.",
+      "time": "2h ago",
+      "read": false,
+      "type": "info"
+    },
+    {
+      "id": "ntf_2",
+      "title": "Cash Wallet Refilled",
+      "message": "₹5,000 transferred from HDFC Salary to Cash Wallet.",
+      "time": "Yesterday",
+      "read": false,
+      "type": "success"
+    },
+    {
+      "id": "ntf_3",
+      "title": "Split Reminder: Rahul Sharma",
+      "message": "Rahul owes you ₹5,000 for Goa flight booking share.",
+      "time": "3 days ago",
+      "read": true,
+      "type": "warning"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+node_modules/
+my-app/node_modules/
+server/node_modules/
+my-app/dist/
+.env
+.env.local
+server/.env
+server/.env.local
+server/data/*.db
+server/data/*.db-journal
+server/data/*.db-wal
+server/data/*.db-shm
+.vercel
+*.log
