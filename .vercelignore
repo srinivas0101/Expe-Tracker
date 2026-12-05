@@ -1,0 +1,9 @@
+node_modules
+my-app/node_modules
+server/node_modules
+server/data
+server/views
+server/public
+server/bin
+server/routes/index.js
+server/routes/users.js

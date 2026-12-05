@@ -1,11 +1,11 @@
 {
   "regions": ["bom1"],
-  "installCommand": "npm install && npm install --prefix my-app",
+  "installCommand": "node -e \"require('fs').rmSync('server/node_modules',{recursive:true,force:true})\" && npm install && npm install --prefix my-app",
   "buildCommand": "npm run build --prefix my-app",
   "outputDirectory": "my-app/dist",
   "functions": {
     "api/index.js": {
-      "includeFiles": "server/{app.js,db/**,data/**,middleware/**,routes/**,store/**}"
+      "includeFiles": "server/{app.js,db/**,middleware/**,routes/api.js,store/**}"
     }
   },
   "rewrites": [
