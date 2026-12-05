@@ -16,9 +16,20 @@ app.use((req, res, next) => {
   res.header('X-Frame-Options', 'DENY');
   res.header('Referrer-Policy', 'strict-origin-when-cross-origin');
 
-  const allowedOrigin = process.env.ALLOWED_ORIGIN;
-  if (allowedOrigin) {
-    res.header('Access-Control-Allow-Origin', allowedOrigin);
+  const rawAllowed = process.env.ALLOWED_ORIGIN || '';
+  const allowedOrigins = rawAllowed
+    .split(',')
+    .map((origin) => origin.trim().replace(/\/+$/, ''))
+    .filter(Boolean);
+  const requestOrigin = (req.headers.origin || '').replace(/\/+$/, '');
+
+  if (allowedOrigins.length > 0) {
+    if (allowedOrigins.includes('*')) {
+      res.header('Access-Control-Allow-Origin', '*');
+    } else if (requestOrigin && allowedOrigins.includes(requestOrigin)) {
+      res.header('Access-Control-Allow-Origin', requestOrigin);
+      res.header('Vary', 'Origin');
+    }
   } else if (process.env.NODE_ENV !== 'production' && !process.env.VERCEL) {
     res.header('Access-Control-Allow-Origin', req.headers.origin || '*');
   }
@@ -35,6 +46,10 @@ app.use(logger(process.env.NODE_ENV === 'production' ? 'combined' : 'dev'));
 app.use(express.json({ limit: '1mb' }));
 app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
+
+app.get('/', (req, res) => {
+  res.json({ ok: true, service: 'fintrack-api' });
+});
 
 app.use('/api', apiRouter);
 

@@ -1,0 +1,14 @@
+{
+  "regions": ["bom1"],
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "{app.js,db/**,middleware/**,routes/api.js,store/**}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/api"
+    }
+  ]
+}

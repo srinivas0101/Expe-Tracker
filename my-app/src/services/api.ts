@@ -8,7 +8,7 @@ import type {
   UserProfile,
 } from '../types/finance';
 
-const API_BASE = import.meta.env.VITE_API_BASE ?? '';
+const API_BASE = (import.meta.env.VITE_API_BASE ?? '').replace(/\/+$/, '');
 export const JWT_STORAGE_KEY = 'fintrack_jwt_token_v1';
 
 export function getStoredToken(): string | null {
