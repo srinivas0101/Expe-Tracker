@@ -1,6 +1,10 @@
 {
   "name": "fintrack-monorepo",
   "private": true,
+  "workspaces": [
+    "my-app",
+    "server"
+  ],
   "dependencies": {
     "@libsql/client": "^0.17.2",
     "@tailwindcss/vite": "^4.3.5",

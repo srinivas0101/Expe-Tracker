@@ -1,6 +1,5 @@
 {
   "regions": ["bom1"],
-  "installCommand": "node -e \"require('fs').rmSync('server/node_modules',{recursive:true,force:true})\" && npm install && npm install --prefix my-app",
   "buildCommand": "npm run build --prefix my-app",
   "outputDirectory": "my-app/dist",
   "functions": {
